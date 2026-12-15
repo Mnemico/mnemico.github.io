@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mnemico: a learning conversation about your own material that you can interrupt</title>
+  <meta name="description" content="Mnemico turns your sources and a learning objective into a two-host conversation you can interrupt, question and continue, with every answer grounded in your sources.">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="Mnemico">
+  <meta property="og:description" content="A learning conversation about your own material that you can interrupt.">
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#top" aria-label="Mnemico home"><span class="brand__logo" aria-hidden="true"></span>Mnemico</a>
+      <nav class="nav" aria-label="Main">
+        <a class="nav__link" href="#how">How it works</a>
+        <a class="nav__link" href="#trust">Trust</a>
+        <a class="nav__link" href="#status">Where it stands</a>
+        <button class="button button--primary button--small" type="button" data-modal="modal-waitlist">Join the waitlist</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: VIS-001, PRB-001 -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <p class="hero__kicker">Interruptible learning</p>
+        <h1 class="hero__title">A learning conversation about your own material <em>that you can interrupt.</em></h1>
+        <p class="hero__lede">Mnemico turns a source collection and a learning objective into a natural two-host conversation that the learner can interrupt, question and continue. Every answer comes from your sources, with the citation.</p>
+        <div class="hero__actions">
+          <button class="button button--primary" type="button" data-modal="modal-waitlist">Join the waitlist</button>
+          <a class="button button--ghost" href="#how">See how it works</a>
+        </div>
+        <p class="hero__note">Working software today, used by its founder. Not yet open to others.</p>
+
+        <div class="convo reveal" aria-label="An example of a conversation (illustrative)">
+          <span class="tag tag--example">EXAMPLE · the product demo's sample document</span>
+          <div class="convo__line"><span class="convo__who convo__who--a">Expert</span><p class="convo__say">The engine keeps interruption restartable by publishing only validated turns.<span class="convo__cite">source</span></p></div>
+          <div class="convo__line"><span class="convo__who convo__who--b">Skeptic</span><p class="convo__say">Validated against what, exactly: the passage itself?</p></div>
+          <p class="convo__event">You press stop. The audio stops right away.</p>
+          <div class="convo__line convo__line--you"><span class="convo__who convo__who--you">You</span><p class="convo__say">How often does Helios checkpoint playback?</p></div>
+          <div class="convo__line"><span class="convo__who convo__who--a">Expert</span><p class="convo__say">Helios checkpoints playback every 250 milliseconds, so resumed audio cannot reuse stale output.<span class="convo__cite">source</span> Back to where we were.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem: PRB-001, PRB-002, PRB-003 -->
+    <section class="section" id="problem">
+      <div class="wrap">
+        <p class="section__kicker">The problem</p>
+        <h2 class="section__title">Owning the material is not the same as <em>understanding it.</em></h2>
+        <p class="section__lede">You turn forty documents about your own product into an AI podcast. Twenty minutes in, a host says something you don't recognize. You can't stop it and ask whether that's even in your documents. By the end you have heard a lot and can explain very little.</p>
+        <div class="grid grid--3">
+          <div class="card reveal"><p class="card__label">Passive</p><h3 class="card__title">AI audio keeps talking</h3><p class="card__text">Generated overviews are easy to listen to, but the hosts never respond to your confusion.</p></div>
+          <div class="card reveal"><p class="card__label">Exposure</p><h3 class="card__title">Rereading isn't understanding</h3><p class="card__text">Search and summaries show information. They don't reveal what you misunderstood.</p></div>
+          <div class="card reveal"><p class="card__label">Unverifiable</p><h3 class="card__title">Hard to check what's true</h3><p class="card__text">Answers rarely point to the passage they came from.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works: PRD-002, PRD-003, PRD-004, PRD-005, COR-001, COR-002 -->
+    <section class="section" id="how">
+      <div class="wrap">
+        <p class="section__kicker">How it works</p>
+        <h2 class="section__title">Structure over voices.</h2>
+        <p class="section__lede">Two hosts with different ways of reasoning, a plan aimed at what you want to understand, every line checked against your sources, a real answer when you interrupt, and a continuation that reflects your question.</p>
+        <ol class="steps">
+          <li class="steps__item reveal"><h3 class="steps__title">Add your sources</h3><p class="steps__text">Markdown, text or PDF, each passage tracked to its page or section.</p></li>
+          <li class="steps__item reveal"><h3 class="steps__title">Set a goal</h3><p class="steps__text">Say what you need to understand, and choose a pair of hosts.</p></li>
+          <li class="steps__item reveal"><h3 class="steps__title">Listen</h3><p class="steps__text">About fifteen minutes, with a transcript that highlights each word.</p></li>
+          <li class="steps__item reveal"><h3 class="steps__title">Interrupt and ask</h3><p class="steps__text">By voice or text. The hosts answer with the citation, then resume exactly where they stopped.</p></li>
+          <li class="steps__item reveal"><h3 class="steps__title">An honest recap</h3><p class="steps__text">An optional check at the end. What was discussed is kept apart from what you showed. No mastery score.</p></li>
+        </ol>
+        <div class="shots">
+          <div class="shots__item reveal"><img src="assets/mnemico-interrupt.png" alt="Mnemico's player with the Ask a question panel open in the middle of a discussion" loading="lazy"></div>
+          <div class="shots__item reveal"><img src="assets/mnemico-evidence.png" alt="An answer in the transcript with its source passage open beside it" loading="lazy"></div>
+        </div>
+        <p class="shots__cap">Left: interrupting to ask. Right: the answer with its source passage open. Frames from the product demo: the real web app on a test backend with scripted replies (October 2026).</p>
+      </div>
+    </section>
+
+    <!-- Mechanism and numbers: PRD-004, PRD-006, PRD-008, PRD-009, TRU-001 -->
+    <section class="section" id="mechanism">
+      <div class="wrap">
+        <p class="section__kicker">The mechanism</p>
+        <h2 class="section__title">Models propose. A deterministic coordinator decides. <em>Nothing unchecked is spoken.</em></h2>
+        <div class="grid grid--3">
+          <div class="card reveal"><p class="stat">27 <small>ms</small></p><p class="card__text">to stop the audio when you interrupt (95th percentile, in a browser, 30 interrupts)</p><p class="src">Release gate, October 2026</p></div>
+          <div class="card reveal"><p class="stat">50/50</p><p class="card__text">cited claims supported, in an independent grounding review</p><p class="src">Release gate, October 2026</p></div>
+          <div class="card reveal"><p class="stat">26/26</p><p class="card__text">protocol scenarios passing, exact resume included</p><p class="src">Acceptance suite, re-run December 2026</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust: TRU-003, TRU-005, PRD-007, PRD-016 -->
+    <section class="section" id="trust">
+      <div class="wrap">
+        <p class="section__kicker">Trust and privacy</p>
+        <h2 class="section__title">Local, or one approved cloud service. <em>Never a silent switch.</em></h2>
+        <div class="grid grid--3">
+          <div class="card reveal"><p class="card__label">Visible boundary</p><p class="card__text">Every session says where it runs and what leaves your computer. If a check fails, it stops rather than quietly sending your material to the cloud.</p></div>
+          <div class="card reveal"><p class="card__label">Your machine</p><p class="card__text">Mnemico is self-hosted. Local models, voices and transcription can run on your own computer; the cloud path uses the OpenAI API only with your consent.</p></div>
+          <div class="card reveal"><p class="card__label">Your text is data</p><p class="card__text">Instructions hidden inside a document are treated as content to cite, never as commands to follow.</p></div>
+        </div>
+        <p class="section__lede">Today the cloud configuration is the one that passed the release gates. The fully local path works end to end, but answers take over 20 seconds on a laptop.</p>
+      </div>
+    </section>
+
+    <!-- Status: PRD-001, PRD-008, PRD-009, PRD-010 -->
+    <section class="section" id="status">
+      <div class="wrap">
+        <p class="section__kicker">Where it stands</p>
+        <h2 class="section__title">The software passed its release gates. <em>Whether it helps people learn is the next thing to measure.</em></h2>
+        <div class="grid grid--2">
+          <div class="card reveal"><span class="tag tag--built">BUILT</span><h3 class="card__title">Working software</h3><p class="card__text">Built in eight phases in October 2026 and accepted at each step. It runs on a laptop and in a phone browser.</p></div>
+          <div class="card card--warn reveal"><p class="card__label">Not yet</p><p class="card__text">No users beyond the founder. The learning experiment so far used simulated learners, so there is no evidence yet that Mnemico improves learning. A study with real learners, with consent, comes next.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Device: VIS-003, DEV-001, DEV-004 -->
+    <section class="section" id="device">
+      <div class="wrap">
+        <p class="section__kicker">Research <span class="tag tag--planned">PLANNED</span></p>
+        <h2 class="section__title">Could a small learning device beat a phone? <em>We'll measure before we build.</em></h2>
+        <p class="section__lede">The idea is a voice-first device with a physical stop button, privacy enforced by the hardware, and nothing else on it. It is a concept: no device exists. If a device can't measurably beat a phone on stopping, on the first answer or on privacy, Mnemico stays software.</p>
+      </div>
+    </section>
+
+    <!-- Founder: FDR-001, FDR-003 -->
+    <section class="section" id="founder">
+      <div class="wrap">
+        <p class="section__kicker">Who's building it</p>
+        <h2 class="section__title">Gil Medrano, a designer who builds, and Mnemico's first user.</h2>
+        <div class="founder">
+          <p class="section__lede">15+ years of product design and engineering, and hands-on experience running local AI infrastructure. Mnemico began as his own need to understand his product material before explaining it. His rule while building it: audit your own claims before anyone else does.</p>
+          <div class="card reveal"><p class="card__label">Built honestly</p><p class="card__text">Every claim on this page is checked against the project's records, and what isn't built is labelled as such.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta" id="waitlist">
+      <div class="wrap">
+        <p class="section__kicker">Waitlist</p>
+        <h2 class="section__title">Don't just listen to your sources. <em>Talk to them.</em></h2>
+        <p class="section__lede">Mnemico isn't open to others yet. Join the waitlist to hear when it is, and to take part in the first study with real learners.</p>
+        <div class="cta__actions"><button class="button button--primary" type="button" data-modal="modal-waitlist">Join the waitlist</button></div>
+        <p class="cta__note">We only email you about Mnemico.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <p class="site-footer__brand">Mnemico · interruptible learning</p>
+      <p>Status labels on this page reflect the software as of December 2026: built, planned, or a concept.</p>
+      <p>© 2026 Mnemico.</p>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="modal-waitlist" aria-labelledby="modal-waitlist-title" aria-describedby="modal-waitlist-desc">
+    <button class="modal__close" type="button" data-modal-close aria-label="Close">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3.5 3.5l9 9m0-9l-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal__body" data-modal-body>
+      <p class="section__kicker">Waitlist</p>
+      <h2 class="modal__title" id="modal-waitlist-title">Join the waitlist</h2>
+      <p class="modal__desc" id="modal-waitlist-desc">Be among the first to hear when Mnemico opens to more people. We only email you about Mnemico.</p>
+      <form class="modal__form" action="https://formspree.io/f/mkjbbalw" method="POST" novalidate>
+        <div class="field">
+          <label class="field__label" for="w-email">Email <span class="field__req" aria-hidden="true">*</span></label>
+          <input class="field__input" id="w-email" name="email" type="email" autocomplete="email" required>
+          <p class="field__error" id="w-email-error" hidden></p>
+        </div>
+        <div class="modal__row">
+          <div class="field">
+            <label class="field__label" for="w-name">Name <span class="field__opt">(optional)</span></label>
+            <input class="field__input" id="w-name" name="name" type="text" autocomplete="name">
+            <p class="field__error" id="w-name-error" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="w-role">What you'd learn <span class="field__opt">(optional)</span></label>
+            <input class="field__input" id="w-role" name="interest" type="text" placeholder="Product docs, research, lessons…">
+            <p class="field__error" id="w-role-error" hidden></p>
+          </div>
+        </div>
+        <div class="field field--trap" aria-hidden="true">
+          <label for="w-gotcha">Leave this empty</label>
+          <input id="w-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <p class="modal__error" role="alert" hidden></p>
+        <button class="button button--primary" type="submit">Join the waitlist</button>
+      </form>
+    </div>
+    <div class="modal__done" data-modal-done hidden>
+      <h2 class="modal__title">You're on the list</h2>
+      <p class="modal__desc" data-done-text></p>
+      <button class="button button--ghost" type="button" data-modal-close>Close</button>
+    </div>
+  </dialog>
+</body>
+</html>
